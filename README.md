@@ -2,7 +2,7 @@
 
 **Actividad:** Semana 7 · Actividad formativa individual · Desarrollo App Móviles I (PMY2201)
 **Estudiante:** Francisco Parra
-**Estado:** reestructuración MVVM implementada. **33 pruebas JVM y 6 pruebas instrumentadas pasan** (AVD Pixel_4). Evidencias E3 a E8 guardadas en `evidencias/`. Faltan E1 y E2 (capturas de explorador y Android Studio, que se toman a mano).
+**Estado:** reestructuración MVVM implementada. **33 pruebas JVM y 6 pruebas instrumentadas pasan** (AVD Pixel_4). Evidencias E3 a E8 guardadas en `evidencias/`. Falta E2 (captura de Android Studio, que se toma a mano).
 
 Aplicación Android en Kotlin para la gestión de una veterinaria (dueños, mascotas, consultas, productos y pedidos). En S7 la aplicación de S6 se reestructura con el patrón **MVVM**, aplicando **SOLID** y **KISS**. El comportamiento para el usuario se mantiene igual que en S6.
 
@@ -119,7 +119,8 @@ No hay una herramienta de cobertura numérica configurada (JaCoCo), así que el 
 
 | # | Qué muestra | Archivo | Estado |
 |---|---|---|---|
-| E1 | Estructura modular en el explorador de archivos | — | **Pendiente** (captura manual) |
+| E1 | Estructura modular en el explorador de archivos (módulos `app`, `datos`, `ui`, `utilidades`) | `evidencias/E1-estructura-explorador.png` | Hecha |
+| E1b | Paquete `ui/pantallas` en el explorador | `evidencias/E1b-ui-pantallas-explorador.png` | Hecha |
 | E2 | Estructura en la vista Project de Android Studio | — | **Pendiente** (captura manual) |
 | E3 | Inicio mostrando el indicador "Generando resumen..." | `evidencias/E3-inicio-progreso.png` | Hecha |
 | E4 | Pedidos: formulario con cantidades y stock | `evidencias/E4-pedidos-formulario.png` | Hecha |
