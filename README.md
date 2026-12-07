@@ -130,7 +130,7 @@ No hay una herramienta de cobertura numérica configurada (JaCoCo), así que el 
 | E7 | Resultado de las 33 pruebas JVM | `evidencias/resultados/` (`jvm/`, `RESUMEN.md`) | Hecha |
 | E8 | Resultado de las 6 pruebas instrumentadas | `evidencias/resultados/instrumentadas/` | Hecha |
 
-Las capturas E3 a E6 se tomaron del emulador Pixel_4 con `adb`.
+Las capturas E3 y E6 se tomaron en el emulador Pixel_4 desde Android Studio. Las E4 y E5 se tomaron del mismo emulador con `adb`.
 
 ## 8. Retroalimentación de S6
 
