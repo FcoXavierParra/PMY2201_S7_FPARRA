@@ -7,6 +7,8 @@ import androidx.lifecycle.viewModelScope
 import com.example.veterinariaapp.datos.ContenedorCompartido
 import com.example.veterinariaapp.servicio.ServicioClientes
 import com.example.veterinariaapp.servicio.ServicioPedidos
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -30,6 +32,14 @@ class MainViewModel(
     private val _textoCarga = MutableLiveData("Cargando datos...")
     val textoCarga: LiveData<String> = _textoCarga
 
+    // Referencia a la carga en curso: evita lanzar dos actualizaciones a la vez.
+    // Va antes del init, porque el init ya lanza una carga.
+    private var trabajoCarga: Job? = null
+
+    // Error de la última actualización (null si no hubo). Va en Inicio, porque el panel de progreso ya no está visible
+    private val _error = MutableLiveData<String?>(null)
+    val error: LiveData<String?> = _error
+
     init {
         refrescar("Cargando datos...")
     }
@@ -42,12 +52,22 @@ class MainViewModel(
 
     // Botón "Actualizar resumen": muestra progreso. La demora es simulada (ver README, 5.2)
     fun refrescar(texto: String = "Generando resumen...") {
-        viewModelScope.launch {
+        if (trabajoCarga?.isActive == true) return
+
+        trabajoCarga = viewModelScope.launch {
             _textoCarga.value = texto
             _cargando.value = true
-            delay(DEMORA_CARGA_MS)
-            _resumen.value = construirResumen()
-            _cargando.value = false
+            _error.value = null
+            try {
+                delay(DEMORA_CARGA_MS)
+                _resumen.value = construirResumen()
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                _error.value = "Error al actualizar los datos."
+            } finally {
+                _cargando.value = false
+            }
         }
     }
 

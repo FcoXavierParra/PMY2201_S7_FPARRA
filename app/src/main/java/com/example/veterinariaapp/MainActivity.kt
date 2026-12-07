@@ -12,11 +12,11 @@ import androidx.compose.runtime.livedata.observeAsState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import com.example.veterinariaapp.ui.ConsultaViewModel
-import com.example.veterinariaapp.ui.Greeting
 import com.example.veterinariaapp.ui.MainViewModel
-import com.example.veterinariaapp.ui.PantallaVeterinaria
 import com.example.veterinariaapp.ui.RegistroViewModel
 import com.example.veterinariaapp.ui.Seccion
+import com.example.veterinariaapp.ui.componentes.Greeting
+import com.example.veterinariaapp.ui.pantallas.PantallaVeterinaria
 import com.example.veterinariaapp.ui.theme.VeterinariaTheme
 
 // Punto de entrada: observa los tres ViewModels y reenvía las acciones. No contiene lógica de negocio ni de diseño.
@@ -35,6 +35,7 @@ class MainActivity : ComponentActivity() {
                 val resumen = mainViewModel.resumen.observeAsState().value
                 val cargando = mainViewModel.cargando.observeAsState(true).value
                 val textoCarga = mainViewModel.textoCarga.observeAsState("Cargando datos...").value
+                val errorCarga = mainViewModel.error.observeAsState().value
                 val registro = registroViewModel.estado.observeAsState().value
                 val productos = consultaViewModel.lista.observeAsState(emptyList()).value
 
@@ -57,6 +58,7 @@ class MainActivity : ComponentActivity() {
                         textoCarga = textoCarga,
                         resumen = resumen,
                         onActualizar = { mainViewModel.refrescar() },
+                        errorCarga = errorCarga,
                         registro = registro,
                         onNombre = registroViewModel::cambiarNombre,
                         onCorreo = registroViewModel::cambiarCorreo,

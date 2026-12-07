@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.veterinariaapp.ServicioClientesTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-06T21:59:23.073Z" hostname="CCDNBA11018239" time="0.159">
+  <properties/>
+  <testcase name="mascota de dueno no registrado se rechaza" classname="com.example.veterinariaapp.ServicioClientesTest" time="0.128"/>
+  <testcase name="repositorio no guarda dos elementos iguales y conserva el orden de registro" classname="com.example.veterinariaapp.ServicioClientesTest" time="0.002"/>
+  <testcase name="mascota repetida se rechaza" classname="com.example.veterinariaapp.ServicioClientesTest" time="0.006"/>
+  <testcase name="resumen inicial cuenta clientes y ultimo cliente nuevo" classname="com.example.veterinariaapp.ServicioClientesTest" time="0.001"/>
+  <testcase name="consulta de mascota registrada se guarda" classname="com.example.veterinariaapp.ServicioClientesTest" time="0.003"/>
+  <testcase name="cliente nuevo suma al total y pasa a ser el ultimo" classname="com.example.veterinariaapp.ServicioClientesTest" time="0.001"/>
+  <testcase name="cliente reutilizado actualiza telefono y direccion" classname="com.example.veterinariaapp.ServicioClientesTest" time="0.001"/>
+  <testcase name="cliente con mismo nombre y correo en mayusculas se reutiliza" classname="com.example.veterinariaapp.ServicioClientesTest" time="0.0"/>
+  <testcase name="cliente reutilizado no suma y no cambia el ultimo cliente" classname="com.example.veterinariaapp.ServicioClientesTest" time="0.001"/>
+  <testcase name="consulta sin motivo o de mascota no registrada se rechaza" classname="com.example.veterinariaapp.ServicioClientesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

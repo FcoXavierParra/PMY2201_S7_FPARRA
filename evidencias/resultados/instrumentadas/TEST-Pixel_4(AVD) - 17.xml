@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="6" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-12-06T22:00:21" hostname="localhost">
+  <testsuite name="com.example.veterinariaapp.ExampleInstrumentedTest" tests="1" failures="0" errors="0" skipped="0" time="0.003" timestamp="2026-12-06T22:00:21" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="useAppContext" classname="com.example.veterinariaapp.ExampleInstrumentedTest" time="0.003" />
+  </testsuite>
+  <testsuite name="com.example.veterinariaapp.FlujoPedidoTest" tests="1" failures="0" errors="0" skipped="0" time="14.486" timestamp="2026-12-06T22:00:21" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="pedidoConfirmadoDescuentaElStockEnProductos" classname="com.example.veterinariaapp.FlujoPedidoTest" time="14.486" />
+  </testsuite>
+  <testsuite name="com.example.veterinariaapp.FormularioValidacionTest" tests="1" failures="0" errors="0" skipped="0" time="8.414" timestamp="2026-12-06T22:00:21" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="correoInvalidoDeshabilitaConfirmarHastaCorregirlo" classname="com.example.veterinariaapp.FormularioValidacionTest" time="8.414" />
+  </testsuite>
+  <testsuite name="com.example.veterinariaapp.NavegacionMenuTest" tests="1" failures="0" errors="0" skipped="0" time="4.042" timestamp="2026-12-06T22:00:21" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="menuLlevaAPedidosYMuestraFormulario" classname="com.example.veterinariaapp.NavegacionMenuTest" time="4.042" />
+  </testsuite>
+  <testsuite name="com.example.veterinariaapp.ProgresoCargaTest" tests="1" failures="0" errors="0" skipped="0" time="3.798" timestamp="2026-12-06T22:00:21" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="actualizarResumenMuestraProgresoYLuegoElContenido" classname="com.example.veterinariaapp.ProgresoCargaTest" time="3.798" />
+  </testsuite>
+  <testsuite name="com.example.veterinariaapp.RotacionFormularioTest" tests="1" failures="0" errors="0" skipped="0" time="6.474" timestamp="2026-12-06T22:00:21" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="datosYCantidadesSeConservanAlGirarLaPantalla" classname="com.example.veterinariaapp.RotacionFormularioTest" time="6.474" />
+  </testsuite>
+</testsuites>

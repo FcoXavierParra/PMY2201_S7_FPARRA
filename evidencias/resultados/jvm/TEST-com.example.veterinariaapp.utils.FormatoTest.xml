@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.veterinariaapp.utils.FormatoTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-06T21:59:25.016Z" hostname="CCDNBA11018239" time="0.06">
+  <properties/>
+  <testcase name="montos se separan por miles" classname="com.example.veterinariaapp.utils.FormatoTest" time="0.049"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

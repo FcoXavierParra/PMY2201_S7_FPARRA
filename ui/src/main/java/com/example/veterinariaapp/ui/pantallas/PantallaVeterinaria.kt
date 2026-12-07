@@ -1,4 +1,4 @@
-package com.example.veterinariaapp.ui
+package com.example.veterinariaapp.ui.pantallas
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.tween
@@ -34,6 +34,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.unit.dp
 import com.example.veterinariaapp.modelo.Mascota
+import com.example.veterinariaapp.ui.EstadoRegistro
+import com.example.veterinariaapp.ui.ProductoUi
+import com.example.veterinariaapp.ui.ResumenUi
+import com.example.veterinariaapp.ui.Seccion
 
 // Pantalla principal: barra superior con menú desplegable, contenido animado por sección y progreso de carga.
 // No conoce los ViewModels: recibe estados ya preparados y reporta acciones (MainActivity hace la conexión).
@@ -47,6 +51,7 @@ fun PantallaVeterinaria(
     textoCarga: String,
     resumen: ResumenUi,
     onActualizar: () -> Unit,
+    errorCarga: String?,
     registro: EstadoRegistro,
     onNombre: (String) -> Unit,
     onCorreo: (String) -> Unit,
@@ -93,7 +98,8 @@ fun PantallaVeterinaria(
                                 Seccion.INICIO -> InicioSection(
                                     encabezado = encabezado,
                                     resumen = resumen,
-                                    onActualizar = onActualizar
+                                    onActualizar = onActualizar,
+                                    errorCarga = errorCarga
                                 )
                                 Seccion.CLIENTES -> ClientesSection(
                                     registro = registro,

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.veterinariaapp.ServicioPedidosTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-06T21:59:23.241Z" hostname="CCDNBA11018239" time="0.024">
+  <properties/>
+  <testcase name="pedido con stock se despacha, descuenta stock y cuenta como realizado" classname="com.example.veterinariaapp.ServicioPedidosTest" time="0.007"/>
+  <testcase name="pedido sin stock queda pendiente, informa faltante y no descuenta nada" classname="com.example.veterinariaapp.ServicioPedidosTest" time="0.002"/>
+  <testcase name="pedido de dueno nuevo registra al cliente aunque no haya stock" classname="com.example.veterinariaapp.ServicioPedidosTest" time="0.001"/>
+  <testcase name="total suma IVA del 19 por ciento redondeado" classname="com.example.veterinariaapp.ServicioPedidosTest" time="0.005"/>
+  <testcase name="pedido que supera el stock disponible no se despacha ni descuenta a medias" classname="com.example.veterinariaapp.ServicioPedidosTest" time="0.0"/>
+  <testcase name="pedido despachado no se vuelve a procesar" classname="com.example.veterinariaapp.ServicioPedidosTest" time="0.005"/>
+  <testcase name="resumen inicial cuenta los pedidos previos despachados" classname="com.example.veterinariaapp.ServicioPedidosTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

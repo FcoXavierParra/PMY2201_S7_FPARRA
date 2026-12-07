@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.veterinariaapp.utils.ValidacionesTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-06T21:59:25.085Z" hostname="CCDNBA11018239" time="0.017">
+  <properties/>
+  <testcase name="correos invalidos se rechazan" classname="com.example.veterinariaapp.utils.ValidacionesTest" time="0.006"/>
+  <testcase name="correo valido se normaliza a minusculas" classname="com.example.veterinariaapp.utils.ValidacionesTest" time="0.0"/>
+  <testcase name="nombre se capitaliza y se limpian espacios" classname="com.example.veterinariaapp.utils.ValidacionesTest" time="0.002"/>
+  <testcase name="telefono con letras se rechaza" classname="com.example.veterinariaapp.utils.ValidacionesTest" time="0.0"/>
+  <testcase name="telefono sin codigo de pais se formatea con +56" classname="com.example.veterinariaapp.utils.ValidacionesTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

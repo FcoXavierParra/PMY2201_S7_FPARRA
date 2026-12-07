@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.veterinariaapp.ui.FormularioPedidoTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-06T21:59:28.461Z" hostname="CCDNBA11018239" time="0.096">
+  <properties/>
+  <testcase name="formulario completo con un producto puede confirmar" classname="com.example.veterinariaapp.ui.FormularioPedidoTest" time="0.068"/>
+  <testcase name="producto sin stock no se puede sumar" classname="com.example.veterinariaapp.ui.FormularioPedidoTest" time="0.005"/>
+  <testcase name="formulario vacio no puede confirmar y no muestra errores" classname="com.example.veterinariaapp.ui.FormularioPedidoTest" time="0.0"/>
+  <testcase name="correo con formato invalido marca error solo si hay texto" classname="com.example.veterinariaapp.ui.FormularioPedidoTest" time="0.001"/>
+  <testcase name="cantidad no supera el tope de 10 unidades por pedido" classname="com.example.veterinariaapp.ui.FormularioPedidoTest" time="0.0"/>
+  <testcase name="direccion vacia impide confirmar" classname="com.example.veterinariaapp.ui.FormularioPedidoTest" time="0.001"/>
+  <testcase name="sin productos no puede confirmar aunque los datos esten completos" classname="com.example.veterinariaapp.ui.FormularioPedidoTest" time="0.0"/>
+  <testcase name="cantidad nunca baja de cero" classname="com.example.veterinariaapp.ui.FormularioPedidoTest" time="0.001"/>
+  <testcase name="telefono invalido marca error y no permite confirmar" classname="com.example.veterinariaapp.ui.FormularioPedidoTest" time="0.001"/>
+  <testcase name="cantidad no supera el stock disponible" classname="com.example.veterinariaapp.ui.FormularioPedidoTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
